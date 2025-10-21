@@ -1,0 +1,26 @@
+div, header, sectoin{
+           border: purple solid 2px; 
+        }
+        .bold-text {
+  font-weight: bold;
+}
+
+.bg-pic{
+  background-color: rgb(122, 125, 128);
+
+}
+
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* ทำให้ภาพอยู่ในขอบเขตของกรอบโดยไม่ตัดส่วนใด */
+}
+.paprika-text {
+  font-family: 'Paprika', sans-serif;
+}
+
+
+ .kanit-style {
+            font-family: 'Kanit', sans-serif;
+        }
