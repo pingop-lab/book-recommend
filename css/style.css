@@ -1,12 +1,10 @@
-div, header, sectoin{
-           border: purple solid 2px; 
-        }
+ 
         .bold-text {
   font-weight: bold;
 }
 
 .bg-pic{
-  background-color: rgb(122, 125, 128);
+  background-color: #abc4ff(122, 125, 128);
 
 }
 
@@ -21,6 +19,25 @@ div, header, sectoin{
 }
 
 
- .kanit-style {
-            font-family: 'Kanit', sans-serif;
-        }
+
+ 
+
+
+ .small-img {
+    width: 50px;   /* กำหนดความกว้างใหม่ */
+    height: auto;   /* รักษาสัดส่วนภาพอัตโนมัติ */
+    display: block;
+    margin: 0 auto; /* จัดกึ่งกลางภาพใน card */
+}
+
+
+@font-face {
+  font-family: pizza;
+  src: url(PizzaDemo.ttf);
+}
+
+h2,p,section {
+  font-family: "Sriracha", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
